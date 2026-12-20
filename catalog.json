@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "companions": [
+    {
+      "id": "builtin.moku",
+      "name": "Moku",
+      "version": "1.0.0",
+      "author": "AIMonitor",
+      "official": true,
+      "featured": false,
+      "builtin": true,
+      "minAppVersion": "0.5.0",
+      "description": {
+        "en": "A mint cloud who settles in with a laptop when Codex starts work.",
+        "zh-TW": "薄荷綠的小雲朵，Codex 開工時就抱著筆電陪你工作。"
+      },
+      "providers": [
+        "codex"
+      ],
+      "actions": 35,
+      "sounds": 21
+    },
+    {
+      "id": "builtin.poka",
+      "name": "Poka",
+      "version": "1.0.0",
+      "author": "AIMonitor",
+      "official": true,
+      "featured": false,
+      "builtin": true,
+      "minAppVersion": "0.5.0",
+      "description": {
+        "en": "A little orange flame who keeps Claude Code company with a quill and notebook.",
+        "zh-TW": "暖橘色的小火焰，拿著羽毛筆和筆記本陪 Claude Code 工作。"
+      },
+      "providers": [
+        "claude"
+      ],
+      "actions": 35,
+      "sounds": 21
+    },
+    {
+      "id": "org.aimonitor.luna",
+      "name": "Luna",
+      "version": "1.0.0",
+      "author": "csFishy",
+      "official": true,
+      "featured": true,
+      "builtin": false,
+      "minAppVersion": "0.5.0",
+      "description": {
+        "en": "A moon fox with a star wand. Watch Luna tend her garden, stir a potion and curl up for a nap.",
+        "zh-TW": "揮舞星星魔杖的月狐。和 Luna 一起照顧花園、調製魔藥，忙完再抱著星星打個盹。"
+      },
+      "providers": [
+        "codex",
+        "claude"
+      ],
+      "actions": 38,
+      "sounds": 22,
+      "size": 20009729,
+      "preview": "companions/luna/preview.png",
+      "previewSha256": "6ee58ec5b30d6d26c3aab6e867a6ccaa9bc1a0ed05e68a83a07e8d586e512d3e",
+      "release": "luna-v1.0.0",
+      "file": "Luna.aimon-pet",
+      "sha256": "0c192448d29a4635febcfeb63b6aedc01a41bb926f5eee409ffa0065c364adba"
+    }
+  ]
+}
