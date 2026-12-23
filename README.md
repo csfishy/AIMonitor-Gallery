@@ -1,6 +1,19 @@
 # AI Monitor · Companion Gallery
 
-The official companion catalog for [AI Monitor](https://github.com/csfishy/AIMonitor) on Windows. AI Monitor includes Moku for Codex and Poka for Claude Code. Luna is an optional download for either provider.
+The official companion catalog for [AI Monitor](https://github.com/csfishy/AIMonitor) on Windows. AI Monitor includes Moku for Codex and Poka for Claude Code. Luna and the Christmas companions are optional downloads for either provider.
+
+## Christmas companions · 3.1.0
+
+Each companion has 38 actions, seven themed work animations and 18 sounds. Choose Codex or Claude Code in AI Monitor v0.9.2 or later.
+
+| Preview | Download | At work |
+|---|---|---|
+<img src="companions/rudy/preview.png" width="90" alt="Rudy"> | [Rudy](https://github.com/csfishy/AIMonitor-Gallery/releases/download/rudy-v3.1.0/Rudy.aimon-pet) | Rudy the reindeer follows snowy tracks, checks his compass and marks the summit on his map. |
+<img src="companions/robin/preview.png" width="90" alt="Robin"> | [Robin](https://github.com/csfishy/AIMonitor-Gallery/releases/download/robin-v3.1.0/Robin.aimon-pet) | Robin the songbird plays the xylophone, writes a tune with a quill and rings in Christmas with handbells. |
+<img src="companions/snowy/preview.png" width="90" alt="Snowy"> | [Snowy](https://github.com/csfishy/AIMonitor-Gallery/releases/download/snowy-v3.1.0/Snowy.aimon-pet) | Snowy the polar bear kneads gingerbread dough and decorates star cookies with icing and honey. |
+<img src="companions/belle/preview.png" width="90" alt="Belle"> | [Belle](https://github.com/csfishy/AIMonitor-Gallery/releases/download/belle-v3.1.0/Belle.aimon-pet) | Belle the little sheep knits scarves, stitches gold stars and ties ribbons around Christmas presents. |
+
+Christmas artwork and sounds by csFishy · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Meet Luna
 

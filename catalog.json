@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "companions": [
     {
       "id": "builtin.moku",
@@ -65,6 +65,110 @@
       "release": "luna-v1.0.0",
       "file": "Luna.aimon-pet",
       "sha256": "0c192448d29a4635febcfeb63b6aedc01a41bb926f5eee409ffa0065c364adba"
+    },
+    {
+      "id": "org.aimonitor.rudy",
+      "name": "Rudy",
+      "version": "3.1.0",
+      "author": "csFishy",
+      "official": true,
+      "featured": true,
+      "builtin": false,
+      "minAppVersion": "0.9.2",
+      "description": {
+        "en": "Rudy the reindeer follows snowy tracks, checks his compass and marks the summit on his map.",
+        "zh-TW": "麋鹿 Rudy 沿著雪地足跡前進，對準指北針，在地圖上標出登頂路線。"
+      },
+      "providers": [
+        "codex",
+        "claude"
+      ],
+      "actions": 38,
+      "sounds": 18,
+      "size": 27090294,
+      "preview": "companions/rudy/preview.png",
+      "previewSha256": "5c2161c124d1a5c2f28eba70dc5d62c72314cfe87ed672a741b5bae63c76fff0",
+      "release": "rudy-v3.1.0",
+      "file": "Rudy.aimon-pet",
+      "sha256": "ea85dd41c52dd94f1df71ae98124e559dfa375c85686477b9e44f66186df8480"
+    },
+    {
+      "id": "org.aimonitor.robin",
+      "name": "Robin",
+      "version": "3.1.0",
+      "author": "csFishy",
+      "official": true,
+      "featured": true,
+      "builtin": false,
+      "minAppVersion": "0.9.2",
+      "description": {
+        "en": "Robin the songbird plays the xylophone, writes a tune with a quill and rings in Christmas with handbells.",
+        "zh-TW": "知更鳥 Robin 敲木琴、用羽筆寫下旋律，再搖響聖誕手鈴。"
+      },
+      "providers": [
+        "codex",
+        "claude"
+      ],
+      "actions": 38,
+      "sounds": 18,
+      "size": 23167985,
+      "preview": "companions/robin/preview.png",
+      "previewSha256": "c82f40764717a3b6bf0e8c6c062d568ccc5c8504be5f6dcaac4b78585a26f729",
+      "release": "robin-v3.1.0",
+      "file": "Robin.aimon-pet",
+      "sha256": "c68eb3e311421d452940eae4813dc49c166c84d3477e60431fcf6d8e35eb065e"
+    },
+    {
+      "id": "org.aimonitor.snowy",
+      "name": "Snowy",
+      "version": "3.1.0",
+      "author": "csFishy",
+      "official": true,
+      "featured": true,
+      "builtin": false,
+      "minAppVersion": "0.9.2",
+      "description": {
+        "en": "Snowy the polar bear kneads gingerbread dough and decorates star cookies with icing and honey.",
+        "zh-TW": "北極熊 Snowy 揉好薑餅麵糰，替星星餅乾擠上糖霜、淋上蜂蜜。"
+      },
+      "providers": [
+        "codex",
+        "claude"
+      ],
+      "actions": 38,
+      "sounds": 18,
+      "size": 21512165,
+      "preview": "companions/snowy/preview.png",
+      "previewSha256": "0431ae25c775dc55c4908cf03e8c4b62ed0046561c3a39c90bd66fd75447e902",
+      "release": "snowy-v3.1.0",
+      "file": "Snowy.aimon-pet",
+      "sha256": "7e7ce822500322b69f5d157ffd4c48e7bd016546999211bd82f6f1ae752220ea"
+    },
+    {
+      "id": "org.aimonitor.belle",
+      "name": "Belle",
+      "version": "3.1.0",
+      "author": "csFishy",
+      "official": true,
+      "featured": true,
+      "builtin": false,
+      "minAppVersion": "0.9.2",
+      "description": {
+        "en": "Belle the little sheep knits scarves, stitches gold stars and ties ribbons around Christmas presents.",
+        "zh-TW": "小綿羊 Belle 織著圍巾、繡上金色星星，還替聖誕禮盒繫好緞帶。"
+      },
+      "providers": [
+        "codex",
+        "claude"
+      ],
+      "actions": 38,
+      "sounds": 18,
+      "size": 26215733,
+      "preview": "companions/belle/preview.png",
+      "previewSha256": "a99d265075d3ce1e93d492f29f7059722aeaecb5e2278a7fc7aab24eee64b5c5",
+      "release": "belle-v3.1.0",
+      "file": "Belle.aimon-pet",
+      "sha256": "d97a3c186dd73d571e1ac8302710838d32fe99fb61c30ff8b5777b3a72f327c3"
     }
   ]
 }
